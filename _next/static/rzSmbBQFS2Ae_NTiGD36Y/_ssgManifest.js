@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fpay\u002F[orderId]","\u002Freceipts\u002F[orderId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
